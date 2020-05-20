@@ -1,7 +1,7 @@
 # Bash
 
 ### File Transfer Using SCP:
-scp -i "/Users/ujjwalagrawal/Documents/ssh_keys/health-potli-dev.pem" -r helper/hp_old_data ubuntu@ec2-13-235-254-34.ap-south-1.compute.amazonaws.com:healthpotliserver_staging/helper/
+scp -i "key.pem" -r local_data ubuntu@ec2-15-224-24-34.ap-south-1.compute.amazonaws.com:remote_folder
 
 
 

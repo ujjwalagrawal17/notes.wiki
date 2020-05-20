@@ -21,6 +21,7 @@ scp -i "/Users/ujjwalagrawal/Documents/ssh_keys/health-potli-dev.pem" -r helper/
 ### Reset User Password
 
 ### Exporting a SQL file using DB. 
+ pg_dump -U user -h localhost dbname >> db.sql
 TBA.
 
 ### Importing Data using a SQL file. 
